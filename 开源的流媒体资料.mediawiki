@@ -9,11 +9,11 @@
 
 * 推送端：
    https://github.com/begeekmyfriend/yasea  rtmp 
-   spydroid
-   ffmpeg
-
+   spydroid rtsp
+   ffmpeg   rtsp/rtmp
+ 
 * 播放端：
-    linux vlc
+    linux vlc 
     android ffmpeg
 
 * 实时语音：
